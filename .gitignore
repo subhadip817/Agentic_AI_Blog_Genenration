@@ -6,8 +6,15 @@ dist/
 wheels/
 *.egg-info
 
-# Virtual environments
-.venv
-
 # Environment
 .env
+.env.*
+.venv/
+venv/
+env/
+ENV/
+
+
+# OS Files
+.DS_Store
+Thumbs.db
